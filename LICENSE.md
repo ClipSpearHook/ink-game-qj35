@@ -1,4 +1,4 @@
-
+best ink game Scripts is the best ink game Script, featuring god mode and speed. Safe and powerful for all your needs.
 
 
 
